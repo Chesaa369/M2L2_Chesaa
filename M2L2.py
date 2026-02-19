@@ -44,4 +44,5 @@ async def gbot(ctx):
 
 
 ############ Your Code ###################################
-bot.run("MTQ2ODc2NDcwNzQ2MzYzMTA2Mg.GiOctC.bcIoof76mwVDSzin-6WOw8o2wSQVfPAyD9MSlk")
+
+bot.run("token")
